@@ -1,4 +1,4 @@
-# Specifics of the model and other interesting information
+This page will give you some useful additional information on specific areas of the project:
 
 <details>
   <summary>Calculation of NDVI</summary>
