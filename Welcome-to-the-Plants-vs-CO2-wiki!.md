@@ -1,8 +1,6 @@
-# Welcome to the Plants-vs-CO2 wiki!
+## Specifics of the model and other interesting information
 
 Here you can find useful additional information regarding our project:
-
-## Specifics of the model and other interesting information
 
 <details>
   <summary>Calculation of NDVI</summary>
