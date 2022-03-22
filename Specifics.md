@@ -48,10 +48,3 @@ It is usually structured as "elevation (value), red, green, blue, alpha" because
 The option "use smoothly blended colors" enables interpolation of colors between the specified values/classes - if you have more classes, this looks way better. In our case it's not important, but we include it anyways just to have it in case.
   
 </details>
-
-| Value (class) | Red | Green | Blue | Alpha |
-| ----- | ----- | ----- | ----- | ----- |
-| -9999 | 255 | 255 | 255 | 0 |
-| 1 | 215 | 25 | 28 | 100 | 
-| 2 | 255 | 255 | 120 | 100 |
-| 4 | 26 | 150 | 65 | 100 |
