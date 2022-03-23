@@ -27,7 +27,7 @@ Input values are the frequency of pixels in a class (like "class 3 = 600.000" me
 | 0.4 - 0.6 | 3 | medium level of vegetation (crops) |
 | 0.6 - 1.01 | 4 | high level of vegetation (forest) |
 
-Note: range boundaries are chosen to be min <= values < max. We additionally include values from -1.01, because there are some error values slightly smaller than -1 which we want to include in class 1. Furthermore we want to leave the NoData value of -9999 as it is and not include it, because the coloring works with this value as well (take a look at the coloring chapter).
+Note: range boundaries are chosen to be min <= value < max. We additionally include values from -1.01, because there are some error values slightly smaller than -1 which we want to include in class 1. Furthermore we want to leave the NoData value of -9999 as it is and not include it, because the coloring works with this value as well (take a look at the coloring chapter).
   
 </details>
 
